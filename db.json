@@ -1,0 +1,980 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Site Admin",
+      "email": "admin@gameshelf.dev",
+      "password": "admin123",
+      "role": "admin",
+      "bio": "Keeps the shelves tidy.",
+      "yearlyGoal": 0,
+      "createdAt": "2026-01-02T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Maya Chen",
+      "email": "maya@gameshelf.dev",
+      "password": "maya1234",
+      "role": "user",
+      "bio": "RPG completionist.",
+      "yearlyGoal": 12,
+      "createdAt": "2026-01-05T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Leo Park",
+      "email": "leo@gameshelf.dev",
+      "password": "leo12345",
+      "role": "user",
+      "bio": "Shooters and speedruns.",
+      "yearlyGoal": 20,
+      "createdAt": "2026-01-08T10:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Sara Ali",
+      "email": "sara@gameshelf.dev",
+      "password": "sara1234",
+      "role": "user",
+      "bio": "Story games after work.",
+      "yearlyGoal": 8,
+      "createdAt": "2026-01-12T10:00:00.000Z"
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "cover": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg",
+      "released": "2015-05-18"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "gameId": 326243,
+      "title": "Elden Ring",
+      "cover": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg",
+      "released": "2022-02-25"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "gameId": 4200,
+      "title": "Portal 2",
+      "cover": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg",
+      "released": "2011-04-18"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "gameId": 802,
+      "title": "Borderlands 2",
+      "cover": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg",
+      "released": "2012-09-18"
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "gameId": 3439,
+      "title": "Life is Strange",
+      "cover": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg",
+      "released": "2015-01-29"
+    }
+  ],
+  "wishlist": [
+    {
+      "id": 1,
+      "userId": 2,
+      "gameId": 41494,
+      "title": "Cyberpunk 2077",
+      "cover": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg",
+      "released": "2020-12-10"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "gameId": 3070,
+      "title": "Fallout 4",
+      "cover": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg",
+      "released": "2015-11-09"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "gameId": 28,
+      "title": "Red Dead Redemption 2",
+      "cover": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg",
+      "released": "2018-10-26"
+    },
+    {
+      "id": 4,
+      "userId": 4,
+      "gameId": 58175,
+      "title": "God of War",
+      "cover": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg",
+      "released": "2018-04-20"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "userId": 2,
+      "type": "follow",
+      "fromUserId": 3,
+      "message": "Leo Park started following you",
+      "read": false,
+      "createdAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "type": "follow",
+      "fromUserId": 4,
+      "message": "Sara Ali started following you",
+      "read": false,
+      "createdAt": "2026-11-30T10:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "type": "follow",
+      "fromUserId": 2,
+      "message": "Maya Chen started following you",
+      "read": true,
+      "createdAt": "2026-11-29T10:00:00.000Z"
+    }
+  ],
+  "shelves": [
+    {
+      "id": 1,
+      "userId": 2,
+      "name": "Summer RPGs",
+      "isPublic": true,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "name": "Backlog",
+      "isPublic": false,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "name": "Shooters",
+      "isPublic": true,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "name": "Co-op nights",
+      "isPublic": false,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "name": "Story time",
+      "isPublic": true,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "name": "Maybe later",
+      "isPublic": false,
+      "createdAt": "2026-02-01T09:00:00.000Z"
+    }
+  ],
+  "shelfItems": [
+    {
+      "id": 1,
+      "shelfId": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "cover": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "avgPlaytime": 46,
+      "status": "Completed",
+      "platform": "PC",
+      "startedAt": "2026-06-02",
+      "finishedAt": "2026-07-01"
+    },
+    {
+      "id": 2,
+      "shelfId": 1,
+      "userId": 2,
+      "gameId": 5679,
+      "title": "The Elder Scrolls V: Skyrim",
+      "cover": "https://media.rawg.io/media/games/7cf/7cfc9220b401b7a300e409e539c9afd5.jpg",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "avgPlaytime": 50,
+      "status": "Playing",
+      "platform": "PC",
+      "startedAt": "2026-11-20",
+      "finishedAt": null
+    },
+    {
+      "id": 3,
+      "shelfId": 1,
+      "userId": 2,
+      "gameId": 3070,
+      "title": "Fallout 4",
+      "cover": "https://media.rawg.io/media/games/d82/d82990b9c67ba0d2d09d4e6fa88885a7.jpg",
+      "genres": [
+        "Action",
+        "RPG",
+        "Shooter"
+      ],
+      "avgPlaytime": 69,
+      "status": "Not started",
+      "platform": "PC",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "id": 4,
+      "shelfId": 1,
+      "userId": 2,
+      "gameId": 326243,
+      "title": "Elden Ring",
+      "cover": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg",
+      "genres": [
+        "Action",
+        "RPG"
+      ],
+      "avgPlaytime": 52,
+      "status": "Not started",
+      "platform": "PlayStation",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "id": 5,
+      "shelfId": 2,
+      "userId": 2,
+      "gameId": 1030,
+      "title": "Limbo",
+      "cover": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
+      "genres": [
+        "Adventure",
+        "Puzzle"
+      ],
+      "avgPlaytime": 4,
+      "status": "Completed",
+      "platform": "PC",
+      "startedAt": "2026-03-14",
+      "finishedAt": "2026-03-15"
+    },
+    {
+      "id": 6,
+      "shelfId": 2,
+      "userId": 2,
+      "gameId": 4062,
+      "title": "BioShock Infinite",
+      "cover": "https://media.rawg.io/media/games/fc1/fc1307a2774506b5bd65d7e8424664a7.jpg",
+      "genres": [
+        "Shooter",
+        "Action"
+      ],
+      "avgPlaytime": 12,
+      "status": "Abandoned",
+      "platform": "PC",
+      "startedAt": "2026-04-02",
+      "finishedAt": null
+    },
+    {
+      "id": 7,
+      "shelfId": 3,
+      "userId": 3,
+      "gameId": 4200,
+      "title": "Portal 2",
+      "cover": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg",
+      "genres": [
+        "Shooter",
+        "Puzzle"
+      ],
+      "avgPlaytime": 11,
+      "status": "Completed",
+      "platform": "PC",
+      "startedAt": "2026-02-10",
+      "finishedAt": "2026-02-14"
+    },
+    {
+      "id": 8,
+      "shelfId": 3,
+      "userId": 3,
+      "gameId": 802,
+      "title": "Borderlands 2",
+      "cover": "https://media.rawg.io/media/games/49c/49c3dfa4ce2f6f140cc4825868e858cb.jpg",
+      "genres": [
+        "Shooter",
+        "RPG"
+      ],
+      "avgPlaytime": 36,
+      "status": "Playing",
+      "platform": "PC",
+      "startedAt": "2026-10-05",
+      "finishedAt": null
+    },
+    {
+      "id": 9,
+      "shelfId": 3,
+      "userId": 3,
+      "gameId": 41494,
+      "title": "Cyberpunk 2077",
+      "cover": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg",
+      "genres": [
+        "Action",
+        "RPG",
+        "Shooter"
+      ],
+      "avgPlaytime": 18,
+      "status": "Not started",
+      "platform": "PC",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "id": 10,
+      "shelfId": 4,
+      "userId": 3,
+      "gameId": 422,
+      "title": "Terraria",
+      "cover": "https://media.rawg.io/media/games/f46/f466571d536f2e3ea9e815ad17177501.jpg",
+      "genres": [
+        "Action",
+        "Indie"
+      ],
+      "avgPlaytime": 47,
+      "status": "Playing",
+      "platform": "PC",
+      "startedAt": "2026-09-01",
+      "finishedAt": null
+    },
+    {
+      "id": 11,
+      "shelfId": 4,
+      "userId": 3,
+      "gameId": 13536,
+      "title": "Portal",
+      "cover": "https://media.rawg.io/media/games/7fa/7fa0b586293c5861ee32490e953a4996.jpg",
+      "genres": [
+        "Puzzle",
+        "Adventure"
+      ],
+      "avgPlaytime": 4,
+      "status": "Completed",
+      "platform": "PC",
+      "startedAt": "2026-05-20",
+      "finishedAt": "2026-05-20"
+    },
+    {
+      "id": 12,
+      "shelfId": 5,
+      "userId": 4,
+      "gameId": 3439,
+      "title": "Life is Strange",
+      "cover": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg",
+      "genres": [
+        "Adventure"
+      ],
+      "avgPlaytime": 13,
+      "status": "Completed",
+      "platform": "PC",
+      "startedAt": "2026-08-01",
+      "finishedAt": "2026-08-05"
+    },
+    {
+      "id": 13,
+      "shelfId": 5,
+      "userId": 4,
+      "gameId": 58175,
+      "title": "God of War",
+      "cover": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg",
+      "genres": [
+        "Action"
+      ],
+      "avgPlaytime": 10,
+      "status": "Playing",
+      "platform": "PlayStation",
+      "startedAt": "2026-11-25",
+      "finishedAt": null
+    },
+    {
+      "id": 14,
+      "shelfId": 5,
+      "userId": 4,
+      "gameId": 5286,
+      "title": "Tomb Raider (2013)",
+      "cover": "https://media.rawg.io/media/games/021/021c4e21a1824d2526f925eff6324653.jpg",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "avgPlaytime": 10,
+      "status": "Not started",
+      "platform": "Xbox",
+      "startedAt": null,
+      "finishedAt": null
+    },
+    {
+      "id": 15,
+      "shelfId": 6,
+      "userId": 4,
+      "gameId": 3498,
+      "title": "Grand Theft Auto V",
+      "cover": "https://media.rawg.io/media/games/20a/20aa03a10cda45239fe22d035c0ebe64.jpg",
+      "genres": [
+        "Action",
+        "Adventure"
+      ],
+      "avgPlaytime": 74,
+      "status": "Not started",
+      "platform": "PC",
+      "startedAt": null,
+      "finishedAt": null
+    }
+  ],
+  "sessions": [
+    {
+      "id": 1,
+      "shelfItemId": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "date": "2026-06-02",
+      "minutes": 180,
+      "note": "Good session"
+    },
+    {
+      "id": 2,
+      "shelfItemId": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "date": "2026-06-09",
+      "minutes": 240,
+      "note": "Good session"
+    },
+    {
+      "id": 3,
+      "shelfItemId": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "date": "2026-07-01",
+      "minutes": 300,
+      "note": "Good session"
+    },
+    {
+      "id": 4,
+      "shelfItemId": 2,
+      "userId": 2,
+      "gameId": 5679,
+      "date": "2026-11-20",
+      "minutes": 120,
+      "note": "Good session"
+    },
+    {
+      "id": 5,
+      "shelfItemId": 2,
+      "userId": 2,
+      "gameId": 5679,
+      "date": "2026-11-27",
+      "minutes": 90,
+      "note": "Good session"
+    },
+    {
+      "id": 6,
+      "shelfItemId": 5,
+      "userId": 2,
+      "gameId": 1030,
+      "date": "2026-03-14",
+      "minutes": 150,
+      "note": "Good session"
+    },
+    {
+      "id": 7,
+      "shelfItemId": 5,
+      "userId": 2,
+      "gameId": 1030,
+      "date": "2026-03-15",
+      "minutes": 110,
+      "note": "Good session"
+    },
+    {
+      "id": 8,
+      "shelfItemId": 6,
+      "userId": 2,
+      "gameId": 4062,
+      "date": "2026-04-02",
+      "minutes": 60,
+      "note": "Good session"
+    },
+    {
+      "id": 9,
+      "shelfItemId": 7,
+      "userId": 3,
+      "gameId": 4200,
+      "date": "2026-02-10",
+      "minutes": 200,
+      "note": "Good session"
+    },
+    {
+      "id": 10,
+      "shelfItemId": 7,
+      "userId": 3,
+      "gameId": 4200,
+      "date": "2026-02-12",
+      "minutes": 220,
+      "note": "Good session"
+    },
+    {
+      "id": 11,
+      "shelfItemId": 7,
+      "userId": 3,
+      "gameId": 4200,
+      "date": "2026-02-14",
+      "minutes": 240,
+      "note": "Good session"
+    },
+    {
+      "id": 12,
+      "shelfItemId": 8,
+      "userId": 3,
+      "gameId": 802,
+      "date": "2026-10-05",
+      "minutes": 180,
+      "note": "Good session"
+    },
+    {
+      "id": 13,
+      "shelfItemId": 8,
+      "userId": 3,
+      "gameId": 802,
+      "date": "2026-11-29",
+      "minutes": 150,
+      "note": "Good session"
+    },
+    {
+      "id": 14,
+      "shelfItemId": 10,
+      "userId": 3,
+      "gameId": 422,
+      "date": "2026-09-01",
+      "minutes": 240,
+      "note": "Good session"
+    },
+    {
+      "id": 15,
+      "shelfItemId": 11,
+      "userId": 3,
+      "gameId": 13536,
+      "date": "2026-05-20",
+      "minutes": 200,
+      "note": "Good session"
+    },
+    {
+      "id": 16,
+      "shelfItemId": 12,
+      "userId": 4,
+      "gameId": 3439,
+      "date": "2026-08-01",
+      "minutes": 240,
+      "note": "Good session"
+    },
+    {
+      "id": 17,
+      "shelfItemId": 12,
+      "userId": 4,
+      "gameId": 3439,
+      "date": "2026-08-03",
+      "minutes": 280,
+      "note": "Good session"
+    },
+    {
+      "id": 18,
+      "shelfItemId": 12,
+      "userId": 4,
+      "gameId": 3439,
+      "date": "2026-08-05",
+      "minutes": 250,
+      "note": "Good session"
+    },
+    {
+      "id": 19,
+      "shelfItemId": 13,
+      "userId": 4,
+      "gameId": 58175,
+      "date": "2026-11-25",
+      "minutes": 120,
+      "note": "Good session"
+    }
+  ],
+  "userAchievements": [],
+  "reviews": [
+    {
+      "id": 1,
+      "userId": 2,
+      "gameId": 3328,
+      "rating": 5,
+      "comment": "A masterpiece. Side quests better than most main stories.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 12,
+      "date": "2026-10-06"
+    },
+    {
+      "id": 2,
+      "userId": 3,
+      "gameId": 3328,
+      "rating": 4,
+      "comment": "Great world, combat is a bit floaty.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 30,
+      "date": "2026-10-07"
+    },
+    {
+      "id": 3,
+      "userId": 4,
+      "gameId": 3328,
+      "rating": 4,
+      "comment": "Loved it. The ending with Ciri made me cry when she becomes the witcher.",
+      "spoiler": true,
+      "platform": "PC",
+      "hoursPlayed": 40,
+      "date": "2026-10-08"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "gameId": 4200,
+      "rating": 5,
+      "comment": "Perfect co-op puzzles and the funniest script ever.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 11,
+      "date": "2026-10-09"
+    },
+    {
+      "id": 5,
+      "userId": 2,
+      "gameId": 4200,
+      "rating": 4,
+      "comment": "Short but brilliant.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 9,
+      "date": "2026-10-10"
+    },
+    {
+      "id": 6,
+      "userId": 4,
+      "gameId": 3439,
+      "rating": 5,
+      "comment": "Every choice hurt in the best way.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 13,
+      "date": "2026-10-11"
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "gameId": 1030,
+      "rating": 4,
+      "comment": "Moody and clever.",
+      "spoiler": false,
+      "platform": "PC",
+      "hoursPlayed": 4,
+      "date": "2026-10-12"
+    }
+  ],
+  "reviewVotes": [
+    {
+      "id": 1,
+      "reviewId": 1,
+      "userId": 3
+    },
+    {
+      "id": 2,
+      "reviewId": 1,
+      "userId": 4
+    },
+    {
+      "id": 3,
+      "reviewId": 2,
+      "userId": 2
+    },
+    {
+      "id": 4,
+      "reviewId": 4,
+      "userId": 2
+    },
+    {
+      "id": 5,
+      "reviewId": 4,
+      "userId": 4
+    },
+    {
+      "id": 6,
+      "reviewId": 6,
+      "userId": 2
+    },
+    {
+      "id": 7,
+      "reviewId": 6,
+      "userId": 3
+    }
+  ],
+  "reports": [
+    {
+      "id": 1,
+      "reviewId": 3,
+      "reporterId": 2,
+      "reason": "Spoiler not hidden",
+      "status": "open",
+      "createdAt": "2026-11-20T12:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "reviewId": 2,
+      "reporterId": 4,
+      "reason": "Off-topic",
+      "status": "open",
+      "createdAt": "2026-11-22T12:00:00.000Z"
+    }
+  ],
+  "follows": [
+    {
+      "id": 1,
+      "followerId": 2,
+      "followingId": 3
+    },
+    {
+      "id": 2,
+      "followerId": 2,
+      "followingId": 4
+    },
+    {
+      "id": 3,
+      "followerId": 3,
+      "followingId": 2
+    },
+    {
+      "id": 4,
+      "followerId": 3,
+      "followingId": 4
+    },
+    {
+      "id": 5,
+      "followerId": 4,
+      "followingId": 2
+    },
+    {
+      "id": 6,
+      "followerId": 4,
+      "followingId": 3
+    }
+  ],
+  "activities": [
+    {
+      "id": 1,
+      "userId": 2,
+      "type": "finished",
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "createdAt": "2026-07-01T20:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "userId": 2,
+      "type": "finished",
+      "gameId": 1030,
+      "title": "Limbo",
+      "createdAt": "2026-03-15T20:00:00.000Z"
+    },
+    {
+      "id": 3,
+      "userId": 3,
+      "type": "finished",
+      "gameId": 4200,
+      "title": "Portal 2",
+      "createdAt": "2026-02-14T20:00:00.000Z"
+    },
+    {
+      "id": 4,
+      "userId": 3,
+      "type": "finished",
+      "gameId": 13536,
+      "title": "Portal",
+      "createdAt": "2026-05-20T20:00:00.000Z"
+    },
+    {
+      "id": 5,
+      "userId": 4,
+      "type": "finished",
+      "gameId": 3439,
+      "title": "Life is Strange",
+      "createdAt": "2026-08-05T20:00:00.000Z"
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "type": "reviewed",
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "createdAt": "2026-10-06T18:00:00.000Z"
+    },
+    {
+      "id": 7,
+      "userId": 3,
+      "type": "reviewed",
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "createdAt": "2026-10-07T18:00:00.000Z"
+    },
+    {
+      "id": 8,
+      "userId": 4,
+      "type": "reviewed",
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "createdAt": "2026-10-08T18:00:00.000Z"
+    },
+    {
+      "id": 9,
+      "userId": 3,
+      "type": "reviewed",
+      "gameId": 4200,
+      "title": "Portal 2",
+      "createdAt": "2026-10-09T18:00:00.000Z"
+    },
+    {
+      "id": 10,
+      "userId": 2,
+      "type": "reviewed",
+      "gameId": 4200,
+      "title": "Portal 2",
+      "createdAt": "2026-10-10T18:00:00.000Z"
+    },
+    {
+      "id": 11,
+      "userId": 4,
+      "type": "reviewed",
+      "gameId": 3439,
+      "title": "Life is Strange",
+      "createdAt": "2026-10-11T18:00:00.000Z"
+    },
+    {
+      "id": 12,
+      "userId": 2,
+      "type": "reviewed",
+      "gameId": 1030,
+      "title": "Limbo",
+      "createdAt": "2026-10-12T18:00:00.000Z"
+    }
+  ],
+  "featured": [
+    {
+      "id": 1,
+      "gameId": 326243,
+      "title": "Elden Ring",
+      "cover": "https://media.rawg.io/media/games/b29/b294fdd866dcdb643e7bab370a552855.jpg",
+      "released": "2022-02-25",
+      "order": 1,
+      "spotlight": true
+    },
+    {
+      "id": 2,
+      "gameId": 3328,
+      "title": "The Witcher 3: Wild Hunt",
+      "cover": "https://media.rawg.io/media/games/618/618c2031a07bbff6b4f611f10b6bcdbc.jpg",
+      "released": "2015-05-18",
+      "order": 2,
+      "spotlight": false
+    },
+    {
+      "id": 3,
+      "gameId": 28,
+      "title": "Red Dead Redemption 2",
+      "cover": "https://media.rawg.io/media/games/511/5118aff5091cb3efec399c808f8c598f.jpg",
+      "released": "2018-10-26",
+      "order": 3,
+      "spotlight": false
+    },
+    {
+      "id": 4,
+      "gameId": 58175,
+      "title": "God of War",
+      "cover": "https://media.rawg.io/media/games/4be/4be6a6ad0364751a96229c56bf69be59.jpg",
+      "released": "2018-04-20",
+      "order": 4,
+      "spotlight": false
+    },
+    {
+      "id": 5,
+      "gameId": 4200,
+      "title": "Portal 2",
+      "cover": "https://media.rawg.io/media/games/2ba/2bac0e87cf45e5b508f227d281c9252a.jpg",
+      "released": "2011-04-18",
+      "order": 5,
+      "spotlight": false
+    },
+    {
+      "id": 6,
+      "gameId": 5679,
+      "title": "The Elder Scrolls V: Skyrim",
+      "cover": "https://media.rawg.io/media/games/7cf/7cfc9220b401b7a300e409e539c9afd5.jpg",
+      "released": "2011-11-11",
+      "order": 6,
+      "spotlight": false
+    },
+    {
+      "id": 7,
+      "gameId": 3439,
+      "title": "Life is Strange",
+      "cover": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg",
+      "released": "2015-01-29",
+      "order": 7,
+      "spotlight": false
+    },
+    {
+      "id": 8,
+      "gameId": 41494,
+      "title": "Cyberpunk 2077",
+      "cover": "https://media.rawg.io/media/games/26d/26d4437715bee60138dab4a7c8c59c92.jpg",
+      "released": "2020-12-10",
+      "order": 8,
+      "spotlight": false
+    },
+    {
+      "id": 9,
+      "gameId": 1030,
+      "title": "Limbo",
+      "cover": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
+      "released": "2010-07-21",
+      "order": 9,
+      "spotlight": false
+    }
+  ],
+  "announcements": [
+    {
+      "id": 1,
+      "message": "Welcome to GameShelf v2: shelves, play journals and the Play Next planner are live!",
+      "severity": "info",
+      "active": false,
+      "createdAt": "2026-11-01T09:00:00.000Z"
+    }
+  ]
+}
