@@ -23,5 +23,8 @@ export function useLoad(loader, deps = [], { skip = false } = {}) {
   const reload = useCallback(() => setTick((t) => t + 1), []);
   const setData = useCallback((updater) =>
     setState((s) => ({ ...s, data: typeof updater === 'function' ? updater(s.data) : updater })), []);
-  return { ...state, reload, setData };
+  // A load that is due but whose effect has not run yet still counts as loading,
+  // so a page never renders with loading = false and no data (e.g. right after switching tabs).
+  const pending = !skip && state.data === undefined && !state.error;
+  return { ...state, loading: state.loading || pending, reload, setData };
 }
