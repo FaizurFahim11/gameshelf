@@ -12,12 +12,19 @@ GameShelf is a gamer's companion built on the RAWG API. Guests browse, search, c
 ## Setup
 
 ```bash
-git clone <your-repo-url> gameshelf
+git clone https://github.com/FaizurFahim11/gameshelf.git
 cd gameshelf
 npm install
-cp .env.example .env      # then set VITE_RAWG_KEY=your_key
+cp .env.example .env      # Windows (Command Prompt): copy .env.example .env
+# open .env and set VITE_RAWG_KEY=your_key
 npm start                 # json-server on http://localhost:5001 + app on http://localhost:5173
 ```
+
+Then open <http://localhost:5173> and log in with one of the demo accounts below.
+
+**Windows shortcut:** double-click `start-gameshelf.bat`. It runs `npm install`, creates `.env` from `.env.example` if it is missing, opens the browser and starts the app. Put your RAWG key in `.env` and run it again (or restart) to load game data.
+
+Without a RAWG key the app still starts: your shelves, reviews, feed, stats and admin pages work, and the RAWG sections show "No RAWG API key yet" with a Retry button.
 
 `.env` holds:
 
@@ -26,7 +33,7 @@ VITE_RAWG_KEY=your_rawg_key_here
 VITE_API_URL=http://localhost:5001
 ```
 
-Optional: with json-server stopped, `npm run seed:covers` fills the seeded games' cover images from RAWG. Until then those cards show a placeholder.
+The seeded games already have cover images. Optional: with json-server stopped, `npm run seed:covers` (or `fill-covers.bat` on Windows) refreshes them from RAWG.
 
 | Script | What it does |
 |---|---|
@@ -108,6 +115,6 @@ State placement: values read by the Navbar or several features (session, favouri
 - **json-server runs without `--watch`.** In watch mode, json-server reloads when its own writes change `db.json`. That cut the connection in the middle of a cascade delete during testing and left half-deleted data. Writes are still saved to `db.json`; restart the server after editing the file by hand.
 - **Security is client-side only.** Route guards and hidden buttons are UX, not security: anyone can edit localStorage or call json-server directly. Plain-text passwords in `db.json` are acceptable only for this exercise. The session never stores the password.
 - **The RAWG key is visible in the built bundle**, like any key used in browser code. In production the calls would go through our own server.
-- **Seed covers start empty.** Run `npm run seed:covers` once to fill them; games added through the app get covers automatically.
+- **Seed covers come from RAWG.** They are already filled in `db.json`; run `npm run seed:covers` to refresh them. Games added through the app get covers automatically.
 - RAWG has no playtime filter, so advanced search filters playtime in the browser and a page can come back shorter than 20 results (the page offers "Next page").
 - `VITE_RAWG_URL` (optional) can point the app at another RAWG-compatible base URL, such as a local mock for offline testing.
