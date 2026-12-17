@@ -81,14 +81,6 @@
       "title": "Life is Strange",
       "cover": "https://media.rawg.io/media/games/562/562553814dd54e001a541e4ee83a591c.jpg",
       "released": "2015-01-29"
-    },
-    {
-      "userId": 2,
-      "gameId": 35358,
-      "title": "The Witcher",
-      "cover": "https://media.rawg.io/media/screenshots/2f7/2f70e8bf43b0d6223823aa644b0a2854.jpg",
-      "released": "2007-10-24",
-      "id": 6
     }
   ],
   "wishlist": [
@@ -152,33 +144,6 @@
       "message": "Maya Chen started following you",
       "read": true,
       "createdAt": "2026-11-29T10:00:00.000Z"
-    },
-    {
-      "read": false,
-      "createdAt": "2026-12-09T19:06:29.764Z",
-      "userId": 2,
-      "type": "release",
-      "gameId": 3070,
-      "message": "Fallout 4 is out now (released Nov 9, 2015)",
-      "id": 4
-    },
-    {
-      "read": false,
-      "createdAt": "2026-12-09T19:06:29.795Z",
-      "userId": 2,
-      "type": "release",
-      "gameId": 41494,
-      "message": "Cyberpunk 2077 is out now (released Dec 10, 2020)",
-      "id": 5
-    },
-    {
-      "read": false,
-      "createdAt": "2026-12-09T19:12:47.231Z",
-      "userId": 3,
-      "type": "follow",
-      "fromUserId": 2,
-      "message": "Maya Chen started following you",
-      "id": 6
     }
   ],
   "shelves": [
@@ -653,24 +618,6 @@
       "date": "2026-11-25",
       "minutes": 120,
       "note": "Good session"
-    },
-    {
-      "shelfItemId": 2,
-      "userId": 2,
-      "gameId": 5679,
-      "date": "2026-12-09",
-      "minutes": 75,
-      "note": "Demo session",
-      "id": 20
-    },
-    {
-      "shelfItemId": 2,
-      "userId": 2,
-      "gameId": 5679,
-      "date": "2026-12-09",
-      "minutes": 45,
-      "note": "Quick evening run",
-      "id": 21
     }
   ],
   "userAchievements": [],
@@ -751,17 +698,6 @@
       "platform": "PC",
       "hoursPlayed": 4,
       "date": "2026-10-12"
-    },
-    {
-      "rating": 5,
-      "comment": "Brilliant father-and-son story and the best combat in the series.",
-      "spoiler": false,
-      "platform": "",
-      "hoursPlayed": null,
-      "userId": 2,
-      "gameId": 58175,
-      "date": "2026-12-09",
-      "id": 8
     }
   ],
   "reviewVotes": [
@@ -781,24 +717,24 @@
       "userId": 2
     },
     {
+      "id": 4,
+      "reviewId": 4,
+      "userId": 2
+    },
+    {
       "id": 5,
       "reviewId": 4,
       "userId": 4
     },
     {
+      "id": 6,
+      "reviewId": 6,
+      "userId": 2
+    },
+    {
       "id": 7,
       "reviewId": 6,
       "userId": 3
-    },
-    {
-      "reviewId": 6,
-      "userId": 2,
-      "id": 8
-    },
-    {
-      "reviewId": 4,
-      "userId": 2,
-      "id": 9
     }
   ],
   "reports": [
@@ -820,6 +756,11 @@
     }
   ],
   "follows": [
+    {
+      "id": 1,
+      "followerId": 2,
+      "followingId": 3
+    },
     {
       "id": 2,
       "followerId": 2,
@@ -844,11 +785,6 @@
       "id": 6,
       "followerId": 4,
       "followingId": 3
-    },
-    {
-      "followerId": 2,
-      "followingId": 3,
-      "id": 7
     }
   ],
   "activities": [
@@ -947,14 +883,6 @@
       "gameId": 1030,
       "title": "Limbo",
       "createdAt": "2026-10-12T18:00:00.000Z"
-    },
-    {
-      "userId": 2,
-      "type": "reviewed",
-      "gameId": 58175,
-      "title": "God of War (2018)",
-      "createdAt": "2026-12-09T19:12:07.450Z",
-      "id": 13
     }
   ],
   "featured": [
@@ -1036,7 +964,7 @@
       "title": "Limbo",
       "cover": "https://media.rawg.io/media/games/942/9424d6bb763dc38d9378b488603c87fa.jpg",
       "released": "2010-07-21",
-      "order": 10,
+      "order": 9,
       "spotlight": false
     }
   ],

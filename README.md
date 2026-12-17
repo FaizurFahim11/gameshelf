@@ -6,32 +6,67 @@ GameShelf is a gamer's companion built on the RAWG API. Guests browse, search, c
 
 ## Prerequisites
 
-- Node.js 18 or newer (tested on Node 22) and npm
-- A free RAWG API key from <https://rawg.io/apidocs> (free plan: non-commercial, up to 20,000 requests a month, backlink to RAWG required — it is in the footer)
+- **Node.js 18 or newer** (tested on Node 22), which includes npm. Download the **LTS** installer from <https://nodejs.org>: the `.msi` on Windows, the `.pkg` on macOS. Run it with the default options.
+- **Internet access.** Game data (covers, search, details) comes live from RAWG.
+- **A RAWG API key**, only if your copy has no `.env` file (see step 2). It is free at <https://rawg.io/apidocs> (non-commercial, up to 20,000 requests a month; the RAWG backlink is in the footer).
+
+To check Node is installed, open a terminal (Windows: **Command Prompt**; macOS: **Terminal**) and run `node -v`. It should print `v18` or higher.
 
 ## Setup
 
-```bash
-git clone https://github.com/FaizurFahim11/gameshelf.git
-cd gameshelf
-npm install
-cp .env.example .env      # Windows (Command Prompt): copy .env.example .env
-# open .env and set VITE_RAWG_KEY=your_key
-npm start                 # json-server on http://localhost:5001 + app on http://localhost:5173
-```
+### 1. Get the project
 
-Then open <http://localhost:5173> and log in with one of the demo accounts below.
+- **From the submitted zip:** unzip it. You get a folder called `gameshelf`.
+- **From GitHub:** run `git clone https://github.com/FaizurFahim11/gameshelf.git`, or on the GitHub page click **Code → Download ZIP** and unzip it.
 
-**Windows shortcut:** double-click `start-gameshelf.bat`. It runs `npm install`, creates `.env` from `.env.example` if it is missing, opens the browser and starts the app. Put your RAWG key in `.env` and run it again (or restart) to load game data.
+### 2. Check the RAWG key (`.env`)
 
-Without a RAWG key the app still starts: your shelves, reviews, feed, stats and admin pages work, and the RAWG sections show "No RAWG API key yet" with a Retry button.
-
-`.env` holds:
+The app reads its settings from a file called `.env` in the `gameshelf` folder:
 
 ```
 VITE_RAWG_KEY=your_rawg_key_here
 VITE_API_URL=http://localhost:5001
 ```
+
+- **The submitted zip already includes `.env` with a working key. Skip to step 3.** On macOS, Finder hides files that start with a dot; press **Cmd + Shift + .** to show them.
+- **A GitHub copy has no `.env`** (keys are never committed). Create it from the template, then put your key after `VITE_RAWG_KEY=`:
+  - Windows (Command Prompt, inside the folder): `copy .env.example .env`, then `notepad .env`
+  - macOS (Terminal, inside the folder): `cp .env.example .env`, then `open -e .env`
+
+Without a key the app still starts: shelves, reviews, feed, stats and admin pages work, and the RAWG sections show "No RAWG API key yet" with a Retry button.
+
+### 3. Install and start
+
+**Windows**
+
+- **Easiest:** double-click `start-gameshelf.bat` in the `gameshelf` folder. It runs `npm install` (the first run takes a few minutes), creates `.env` from `.env.example` if it is missing, opens the browser and starts the app.
+- **Or by hand:** open **Command Prompt**, go to the folder and run:
+
+  ```bat
+  cd C:\path\to\gameshelf
+  npm install
+  npm start
+  ```
+
+  Tip: in File Explorer, open the `gameshelf` folder, click the address bar, type `cmd` and press Enter to open Command Prompt already inside it.
+
+**macOS**
+
+Open **Terminal** (Applications → Utilities → Terminal). Type `cd ` (with a space), drag the `gameshelf` folder onto the Terminal window, press Return, then run:
+
+```bash
+npm install
+npm start
+```
+
+**Both:** `npm start` runs json-server on <http://localhost:5001> and the app on <http://localhost:5173> together. Open <http://localhost:5173> in your browser and log in with one of the demo accounts below. Keep the terminal window open while you use the app; press **Ctrl + C** in it to stop.
+
+### Troubleshooting
+
+- **`npm` / `node` is not recognized (Windows) or `command not found` (macOS):** Node.js is not installed, or the terminal was open before you installed it. Install Node.js, then open a new terminal.
+- **"running scripts is disabled on this system" (Windows PowerShell):** use **Command Prompt** or `start-gameshelf.bat` instead of PowerShell.
+- **Port 5173 or 5001 is already in use:** another copy is still running. Close that terminal window (or press Ctrl + C in it) and run `npm start` again.
+- **Game sections show an error:** check your internet connection and the key in `.env`, then restart with `npm start`.
 
 The seeded games already have cover images. Optional: with json-server stopped, `npm run seed:covers` (or `fill-covers.bat` on Windows) refreshes them from RAWG.
 
